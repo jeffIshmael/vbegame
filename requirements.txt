@@ -1,0 +1,6 @@
+mapbox_earcut
+numpy
+pandas
+pyarrow
+scipy
+shapely

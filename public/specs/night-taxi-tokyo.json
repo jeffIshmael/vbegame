@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "title": "Night Taxi Tokyo",
+  "tagline": "Three minutes on the meter. Pick up fares, beat the clock and lose the police.",
+  "city": "tokyo",
+  "genre": "driving",
+  "time": "night",
+  "start": { "lat": 35.6727, "lon": 139.7663 },
+  "car": { "model": "taxi", "color": "#f2b807", "topSpeedKmh": 150, "acceleration": 8.5, "grip": 10.5 },
+  "traffic": { "density": 0.6 },
+  "mission": {
+    "type": "taxi", "timeLimitSec": 180, "bonusSecPerFare": 25, "target": 6000, "currency": "¥",
+    "baseFare": 1500, "farePerKm": 1500, "minKm": 0.6, "maxKm": 1.7,
+    "places": [
+      { "name": "Tokyo Station", "lat": 35.6806, "lon": 139.7644 },
+      { "name": "Ginza Crossing", "lat": 35.6717, "lon": 139.765 },
+      { "name": "Kabukiza Theatre", "lat": 35.6695, "lon": 139.768 },
+      { "name": "Tsukiji Market", "lat": 35.6654, "lon": 139.7707 },
+      { "name": "Shimbashi Station", "lat": 35.6664, "lon": 139.7583 },
+      { "name": "Hibiya Park", "lat": 35.6745, "lon": 139.7575 },
+      { "name": "Nihonbashi Bridge", "lat": 35.684, "lon": 139.7745 },
+      { "name": "Hatchobori", "lat": 35.6748, "lon": 139.777 },
+      { "name": "Kanda Station", "lat": 35.6918, "lon": 139.7709 },
+      { "name": "Akihabara", "lat": 35.6984, "lon": 139.7731 },
+      { "name": "Jimbocho", "lat": 35.696, "lon": 139.7577 },
+      { "name": "Tokyo Tower", "lat": 35.6586, "lon": 139.7454 },
+      { "name": "Zojoji Temple", "lat": 35.6577, "lon": 139.7483 },
+      { "name": "Toranomon Hills", "lat": 35.6669, "lon": 139.7496 },
+      { "name": "Roppongi Crossing", "lat": 35.6628, "lon": 139.7314 }
+    ]
+  },
+  "police": { "cars": 2, "startAfterFares": 1, "fine": 1000, "topSpeedKmh": 118 }
+}
